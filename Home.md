@@ -1,5 +1,3 @@
-Welcome to the assessment wiki!
-
 # あなたのいいところ診断について
 
 ## 使い方
